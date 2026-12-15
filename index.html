@@ -44,8 +44,11 @@ header select{padding:5px;border-radius:6px;border:1px solid #555;background:#1e
 .hide{display:none}
 .unused{margin:14px 14px 0;background:#2b2d31;border-radius:10px;padding:10px 14px}
 .unused h2{font-size:15px;margin:0 0 8px;color:#ffbe62}
-.ulist{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px 14px}
+.ulist{display:grid;grid-template-columns:repeat(auto-fill,minmax(560px,1fr));gap:6px 18px}
 .urow{display:flex;gap:8px;align-items:center;font-size:13px;border-radius:6px}
+.utitle{flex:0 0 46%;min-width:0}
+.unote{flex:1;min-width:0}
+.unote .nstat{min-height:0}
 .urow .play{width:28px;height:28px;font-size:12px}
 .urow .name{font-weight:600;font-size:13px}
 .urow.playing{background:#3a3340}
@@ -66,47 +69,47 @@ header select{padding:5px;border-radius:6px;border:1px solid #555;background:#1e
  <span id="now">102 entries, 50 modded tracks. Tracks are cut to the first 2:30.</span>
 </header>
 <div class="unused"><h2>Unused (41)</h2><div class="ulist">
-<div class="urow"><button class="play" data-src="audio/4b8a247c7755.mp3">&#9654;</button><div><span class="name">SHACKLE</span> <span class="tag">MOD</span></div></div>
-<div class="urow"><button class="play" data-src="audio/4e3e6da9aab2.mp3">&#9654;</button><div><span class="name">ENDLESS</span> <span class="tag">MOD</span></div></div>
-<div class="urow"><button class="play" data-src="audio/a712af6e3eda.mp3">&#9654;</button><div><span class="name">Sincere</span> <span class="ev">Menu</span></div></div>
-<div class="urow"><button class="play" data-src="audio/a17752ec8a15.mp3">&#9654;</button><div><span class="name">Photo shot</span> <span class="ev">Standby</span></div></div>
-<div class="urow"><button class="play" data-src="audio/cf6f6dfe6563.mp3">&#9654;</button><div><span class="name">Friendly</span> <span class="ev">Dialog 1</span></div></div>
-<div class="urow"><button class="play" data-src="audio/e02576bb41b5.mp3">&#9654;</button><div><span class="name">Shinjitsu o tsugeru otoSound to tell the truth(真実を告げる音)</span> <span class="ev">Dialog 2</span></div></div>
-<div class="urow"><button class="play" data-src="audio/685de795c67a.mp3">&#9654;</button><div><span class="name">loop03</span> <span class="ev">Dialog 3</span></div></div>
-<div class="urow"><button class="play" data-src="audio/bd248bc9668d.mp3">&#9654;</button><div><span class="name">Sunrise</span> <span class="ev">Dialog 4</span></div></div>
-<div class="urow"><button class="play" data-src="audio/f1ee11ea2eb2.mp3">&#9654;</button><div><span class="name">KatasutorofiCatastrophe(カタストロフィ)</span> <span class="ev">Dialog 5</span></div></div>
-<div class="urow"><button class="play" data-src="audio/328ebf87889f.mp3">&#9654;</button><div><span class="name">the Lord</span> <span class="ev">Dialog 6</span></div></div>
-<div class="urow"><button class="play" data-src="audio/e93991f60882.mp3">&#9654;</button><div><span class="name">Teek Teek Teek</span> <span class="ev">Conclusion</span></div></div>
-<div class="urow"><button class="play" data-src="audio/a2c04ee03a8e.mp3">&#9654;</button><div><span class="name">Owari no Mukou-gawaThe other side of the end(終わりの向こう側)</span> <span class="ev">Ending</span></div></div>
-<div class="urow"><button class="play" data-src="audio/77a87ca5ab2c.mp3">&#9654;</button><div><span class="name">Asa no otozureMorning Visit(朝の訪れ)</span> <span class="ev">Ending 2</span></div></div>
-<div class="urow"><button class="play" data-src="audio/0d19b7c1f9fe.mp3">&#9654;</button><div><span class="name">Kakuri sa reta muraIsolated village(隔離された村)</span> <span class="ev">Ending 3</span></div></div>
-<div class="urow"><button class="play" data-src="audio/004237f65ed7.mp3">&#9654;</button><div><span class="name">Final Stage 1</span></div></div>
-<div class="urow"><button class="play" data-src="audio/d2a05a97b571.mp3">&#9654;</button><div><span class="name">Aozora BasukeBlue Sky Basketball(青空バスケ)</span> <span class="ev">Final Stage 2</span></div></div>
-<div class="urow"><button class="play" data-src="audio/5c24e23e9ff8.mp3">&#9654;</button><div><span class="name">Winter Dance</span> <span class="ev">Field Intro: Beginner Town (Winter)</span></div></div>
-<div class="urow"><button class="play" data-src="audio/73a473c202bc.mp3">&#9654;</button><div><span class="name">Sabaku no kazeDesert wind(砂漠の風)</span> <span class="ev">Field Intro: Lonely Railway</span></div></div>
-<div class="urow"><button class="play" data-src="audio/d90e0792afb3.mp3">&#9654;</button><div><span class="name">Splash</span> <span class="ev">Field Intro: Whirlpool</span></div></div>
-<div class="urow"><button class="play" data-src="audio/0f5cc0b18960.mp3">&#9654;</button><div><span class="name">Halloween Circus</span> <span class="ev">Field Intro: Circus</span></div></div>
-<div class="urow"><button class="play" data-src="audio/cebfc0210c1f.mp3">&#9654;</button><div><span class="name">Blue Garnet</span> <span class="ev">Field Intro: The Void</span></div></div>
-<div class="urow"><button class="play" data-src="audio/e18f6965e31f.mp3">&#9654;</button><div><span class="name">School life</span> <span class="ev">Field Intro: Schoolyard</span></div></div>
-<div class="urow"><button class="play" data-src="audio/f4e5274d8bb0.mp3">&#9654;</button><div><span class="name">Ashes of the Last Dawn</span> <span class="ev">Field Intro: Ambition</span></div></div>
-<div class="urow"><button class="play" data-src="audio/cb659652bbb6.mp3">&#9654;</button><div><span class="name">Devil Disaster</span> <span class="ev">The Harbinger</span></div></div>
-<div class="urow"><button class="play" data-src="audio/052ccce2ed48.mp3">&#9654;</button><div><span class="name">On the Beach</span> <span class="ev">Title Screen</span></div></div>
-<div class="urow"><button class="play" data-src="audio/e5db2cea6275.mp3">&#9654;</button><div><span class="name">Melty</span> <span class="ev">The Lost Rogue</span></div></div>
-<div class="urow"><button class="play" disabled>&ndash;</button><div><span class="name">Ultimate Weapon Girl</span> <span class="ev">(no file)</span></div></div>
-<div class="urow"><button class="play" data-src="audio/7ffd71272586.mp3">&#9654;</button><div><span class="name">Ultimate Weapon Girl (Instrumental)</span></div></div>
-<div class="urow"><button class="play" disabled>&ndash;</button><div><span class="name">Ultimate Weapon Girl (Bonus Track)</span> <span class="ev">(no file)</span></div></div>
-<div class="urow"><button class="play" data-src="audio/86edb850e2e3.mp3">&#9654;</button><div><span class="name">Pudding Pop (Game Ver.)</span></div></div>
-<div class="urow"><button class="play" data-src="audio/3440f738af79.mp3">&#9654;</button><div><span class="name">Deep_Woods3</span></div></div>
-<div class="urow"><button class="play" data-src="audio/5653b029fbcf.mp3">&#9654;</button><div><span class="name">Strategy</span></div></div>
-<div class="urow"><button class="play" data-src="audio/adf20b5c1770.mp3">&#9654;</button><div><span class="name">Ready to kick your ass</span></div></div>
-<div class="urow"><button class="play" data-src="audio/2eaa75ec2984.mp3">&#9654;</button><div><span class="name">Prairie3</span></div></div>
-<div class="urow"><button class="play" data-src="audio/cc5b3c1f494d.mp3">&#9654;</button><div><span class="name">ANTITHESIS</span></div></div>
-<div class="urow"><button class="play" data-src="audio/1b614872edb4.mp3">&#9654;</button><div><span class="name">Releasing to Infinity</span></div></div>
-<div class="urow"><button class="play" data-src="audio/f6873d409b5d.mp3">&#9654;</button><div><span class="name">RokenrōRock &#x27;n&#x27; Roll(ロケンロー)</span></div></div>
-<div class="urow"><button class="play" data-src="audio/f70538fbbb3c.mp3">&#9654;</button><div><span class="name">Quration</span></div></div>
-<div class="urow"><button class="play" data-src="audio/ff7cf8e67fe0.mp3">&#9654;</button><div><span class="name">Don’t be afraid!! #2</span></div></div>
-<div class="urow"><button class="play" data-src="audio/2143e458392a.mp3">&#9654;</button><div><span class="name">Separation</span></div></div>
-<div class="urow"><button class="play" data-src="audio/9c974c342dc3.mp3">&#9654;</button><div><span class="name">A fight one can</span></div></div>
+<div class="urow"><button class="play" data-src="audio/4b8a247c7755.mp3">&#9654;</button><div class="utitle"><span class="name">SHACKLE</span> <span class="tag">MOD</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: SHACKLE (Pomeranius)"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/4e3e6da9aab2.mp3">&#9654;</button><div class="utitle"><span class="name">ENDLESS</span> <span class="tag">MOD</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: ENDLESS (Terracotta)"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/a712af6e3eda.mp3">&#9654;</button><div class="utitle"><span class="name">Sincere</span> <span class="ev">Menu</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Menu"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/a17752ec8a15.mp3">&#9654;</button><div class="utitle"><span class="name">Photo shot</span> <span class="ev">Standby</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Standby"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/cf6f6dfe6563.mp3">&#9654;</button><div class="utitle"><span class="name">Friendly</span> <span class="ev">Dialog 1</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Dialog 1"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/e02576bb41b5.mp3">&#9654;</button><div class="utitle"><span class="name">Shinjitsu o tsugeru otoSound to tell the truth(真実を告げる音)</span> <span class="ev">Dialog 2</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Dialog 2"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/685de795c67a.mp3">&#9654;</button><div class="utitle"><span class="name">loop03</span> <span class="ev">Dialog 3</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Dialog 3"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/bd248bc9668d.mp3">&#9654;</button><div class="utitle"><span class="name">Sunrise</span> <span class="ev">Dialog 4</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Dialog 4"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/f1ee11ea2eb2.mp3">&#9654;</button><div class="utitle"><span class="name">KatasutorofiCatastrophe(カタストロフィ)</span> <span class="ev">Dialog 5</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Dialog 5"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/328ebf87889f.mp3">&#9654;</button><div class="utitle"><span class="name">the Lord</span> <span class="ev">Dialog 6</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Dialog 6"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/e93991f60882.mp3">&#9654;</button><div class="utitle"><span class="name">Teek Teek Teek</span> <span class="ev">Conclusion</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Conclusion"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/a2c04ee03a8e.mp3">&#9654;</button><div class="utitle"><span class="name">Owari no Mukou-gawaThe other side of the end(終わりの向こう側)</span> <span class="ev">Ending</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Ending"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/77a87ca5ab2c.mp3">&#9654;</button><div class="utitle"><span class="name">Asa no otozureMorning Visit(朝の訪れ)</span> <span class="ev">Ending 2</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Ending 2"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/0d19b7c1f9fe.mp3">&#9654;</button><div class="utitle"><span class="name">Kakuri sa reta muraIsolated village(隔離された村)</span> <span class="ev">Ending 3</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Ending 3"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/004237f65ed7.mp3">&#9654;</button><div class="utitle"><span class="name">Final Stage 1</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Final Stage 1"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/d2a05a97b571.mp3">&#9654;</button><div class="utitle"><span class="name">Aozora BasukeBlue Sky Basketball(青空バスケ)</span> <span class="ev">Final Stage 2</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Final Stage 2"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/5c24e23e9ff8.mp3">&#9654;</button><div class="utitle"><span class="name">Winter Dance</span> <span class="ev">Field Intro: Beginner Town (Winter)</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Field Intro: Beginner Town (Winter)"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/73a473c202bc.mp3">&#9654;</button><div class="utitle"><span class="name">Sabaku no kazeDesert wind(砂漠の風)</span> <span class="ev">Field Intro: Lonely Railway</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Field Intro: Lonely Railway"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/d90e0792afb3.mp3">&#9654;</button><div class="utitle"><span class="name">Splash</span> <span class="ev">Field Intro: Whirlpool</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Field Intro: Whirlpool"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/0f5cc0b18960.mp3">&#9654;</button><div class="utitle"><span class="name">Halloween Circus</span> <span class="ev">Field Intro: Circus</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Field Intro: Circus"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/cebfc0210c1f.mp3">&#9654;</button><div class="utitle"><span class="name">Blue Garnet</span> <span class="ev">Field Intro: The Void</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Field Intro: The Void"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/e18f6965e31f.mp3">&#9654;</button><div class="utitle"><span class="name">School life</span> <span class="ev">Field Intro: Schoolyard</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Field Intro: Schoolyard"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/f4e5274d8bb0.mp3">&#9654;</button><div class="utitle"><span class="name">Ashes of the Last Dawn</span> <span class="ev">Field Intro: Ambition</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Field Intro: Ambition"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/cb659652bbb6.mp3">&#9654;</button><div class="utitle"><span class="name">Devil Disaster</span> <span class="ev">The Harbinger</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: The Harbinger"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/052ccce2ed48.mp3">&#9654;</button><div class="utitle"><span class="name">On the Beach</span> <span class="ev">Title Screen</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Title Screen"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/e5db2cea6275.mp3">&#9654;</button><div class="utitle"><span class="name">Melty</span> <span class="ev">The Lost Rogue</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: The Lost Rogue"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" disabled>&ndash;</button><div class="utitle"><span class="name">Ultimate Weapon Girl</span> <span class="ev">(no file)</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Ultimate Weapon Girl"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/7ffd71272586.mp3">&#9654;</button><div class="utitle"><span class="name">Ultimate Weapon Girl (Instrumental)</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Ultimate Weapon Girl (Instrumental)"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" disabled>&ndash;</button><div class="utitle"><span class="name">Ultimate Weapon Girl (Bonus Track)</span> <span class="ev">(no file)</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Ultimate Weapon Girl (Bonus Track)"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/86edb850e2e3.mp3">&#9654;</button><div class="utitle"><span class="name">Pudding Pop (Game Ver.)</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Pudding Pop"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/3440f738af79.mp3">&#9654;</button><div class="utitle"><span class="name">Deep_Woods3</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Aurora"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/5653b029fbcf.mp3">&#9654;</button><div class="utitle"><span class="name">Strategy</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Guardian"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/adf20b5c1770.mp3">&#9654;</button><div class="utitle"><span class="name">Ready to kick your ass</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Big the Jonathan"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/2eaa75ec2984.mp3">&#9654;</button><div class="utitle"><span class="name">Prairie3</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Big the Haruo"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/cc5b3c1f494d.mp3">&#9654;</button><div class="utitle"><span class="name">ANTITHESIS</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: M10 Robot"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/1b614872edb4.mp3">&#9654;</button><div class="utitle"><span class="name">Releasing to Infinity</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Star Devourer"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/f6873d409b5d.mp3">&#9654;</button><div class="utitle"><span class="name">RokenrōRock &#x27;n&#x27; Roll(ロケンロー)</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Summer Beast"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/f70538fbbb3c.mp3">&#9654;</button><div class="utitle"><span class="name">Quration</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: RoPoChi"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/ff7cf8e67fe0.mp3">&#9654;</button><div class="utitle"><span class="name">Don’t be afraid!! #2</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Swimming Coach"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/2143e458392a.mp3">&#9654;</button><div class="utitle"><span class="name">Separation</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Beach Breaker"></textarea><div class="nstat"></div></div></div>
+<div class="urow"><button class="play" data-src="audio/9c974c342dc3.mp3">&#9654;</button><div class="utitle"><span class="name">A fight one can</span></div><div class="unote"><textarea class="note" rows="1" placeholder="Notes" data-key="Unused: Beach Builder / Beach Buster"></textarea><div class="nstat"></div></div></div>
 </div></div>
 <div class="grid">
 <div class="card" data-status="unchecked" data-name="alicianrone"><img src="icons/fc5df8cf1dad.png" alt="" loading="lazy"><div class="info"><div class="name">Alicianrone</div><div class="track"><button class="play" data-src="audio/f8e500287280.mp3">&#9654;</button><div><span class="tag def">DEFAULT</span> Prairie4 <span class="artist">PeriTune</span></div></div><textarea class="note" rows="2" placeholder="Notes" data-key="Alicianrone"></textarea><div class="nstat"></div></div></div>
@@ -236,17 +239,19 @@ function filter(){const s=q.value.toLowerCase();document.querySelectorAll('.card
   ||(sel.value!=='all'&&c.dataset.status!==sel.value)));}
 q.oninput=filter;only.onchange=filter;sel.onchange=filter;
 
-// card status from the note text: a "change" word wins over an "ok" word;
+// card status from the note text: "fixed" makes it OK whatever else the note says;
+// otherwise a "change" word wins over an "ok" word;
 // an empty note, or one with neither, counts as not checked
+const FIXED_WORDS=/\bfixed\b/i;
 const CHANGE_WORDS=/\b(hate|hated|change|replace|swap|dislike|redo|meh|don'?t like)\b/i;
 const OK_WORDS=/\b(ok|okay|fine|good|keep|love|like|great|perfect)\b/i;
-function statusOf(t){t=t.trim();if(!t)return 'unchecked';
+function statusOf(t){t=t.trim();if(!t)return 'unchecked';if(FIXED_WORDS.test(t))return 'ok';
  if(CHANGE_WORDS.test(t))return 'change';if(OK_WORDS.test(t))return 'ok';return 'unchecked';}
 const LABELS={all:'All',unchecked:'Not checked',ok:'OK',change:'Needs change'};
 function counts(){const n={all:0,unchecked:0,ok:0,change:0};
  document.querySelectorAll('.card').forEach(c=>{n.all++;n[c.dataset.status]++;});
  [...sel.options].forEach(o=>o.textContent=LABELS[o.value]+' ('+n[o.value]+')');}
-function mark(b){b.closest('.card').dataset.status=statusOf(b.value);}
+function mark(b){const c=b.closest('.card');if(c)c.dataset.status=statusOf(b.value);}
 function remarkAll(){document.querySelectorAll('.note').forEach(mark);counts();filter();}
 
 // shared notes, saved to the Google Sheet through the Apps Script web app
